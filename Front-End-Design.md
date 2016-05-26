@@ -7,6 +7,12 @@
 * [U.S. Governance Web Design Standards](https://playbook.cio.gov/designstandards/getting-started/)
 * [HTML: The Living Standard](https://developers.whatwg.org/the-canvas-element.html#the-canvas-element)
 * [ISOBAR Front-end code standards & practices](http://isobar-idev.github.io/code-standards/)
+* [metro design priciples](https://onedrive.live.com/view.aspx?resid=40CFFDE85F1AB56A!1284)
+* [Designing for the Web: Mark Boulton](http://designingfortheweb.co.uk/)
+* [Front-end Job Interview Questions](https://github.com/michaelgenesini/Front-end-Developer-Interview-Questions)
+
+### List
+* [DesignersList](http://www.designerslist.info/)
 
 ## Stock
 
@@ -27,3 +33,5 @@
 ## Tools
 * [App Icon Resizer](https://resizeappicon.com/)
 * [Color Schemes Generator](https://coolors.co/)
+* [UX Checklist](https://uxchecklist.github.io/)
+* [Design Research Techniques](http://designresearchtechniques.com/)
